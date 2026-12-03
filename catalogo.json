@@ -3,6 +3,15 @@
   "storeVersionName": "1.0",
   "storeApkUrl": "https://github.com/Cyver23/mi-apk-store-data/releases/latest/download/MiAPKStore.apk",
   "storeNotes": "Versión inicial conectada al catálogo en la nube y lista para actualizaciones OTA.",
+  "announcement": {
+    "active": false,
+    "id": "aviso_01",
+    "title": "Nuevos canales disponibles",
+    "message": "Ya actualizamos los códigos de Xuper y Apps TV.",
+    "imageUrl": "",
+    "buttonText": "Entendido",
+    "actionUrl": ""
+  },
   "apps": [
     {
       "name": "WhatsApp",
