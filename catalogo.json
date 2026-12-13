@@ -112,6 +112,20 @@
       "active": true
     },
     {
+      "name": "ChocoPop",
+      "subtitle": "11 Dic 2026 • Código: 2412288",
+      "badge": "XF",
+      "category": "Android TV",
+      "subCategory": "Xuper",
+      "releaseDate": "11 Dic 2026",
+      "packageName": "",
+      "url": "",
+      "downloaderCode": "2412288",
+      "isDirect": false,
+      "iconUrl": "https://pbs.twimg.com/profile_images/2039772475517734912/R7AYrju2.jpg",
+      "active": true
+    },
+    {
       "name": "Xuper Focuz",
       "subtitle": "19 Nov 2026 • Código: 4068347",
       "badge": "XF",
